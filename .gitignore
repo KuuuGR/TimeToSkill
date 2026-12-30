@@ -13,3 +13,12 @@ DerivedData/
 # Python
 __pycache__/
 *.pyc
+
+# SQLite sidecar files from local test fixtures
+*.store-shm
+*.store-wal
+
+# Catalog localization intermediates; assembled overlays are committed
+data/skills-catalog/localization/out/
+data/skills-catalog/localization/backups/
+data/skills-catalog/localization/progress/
